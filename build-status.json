@@ -5,9 +5,9 @@
       "channel": "alpha",
       "version": "0.2.3-alpha.3",
       "conclusion": "failure",
-      "headSha": "5912a8f0e965f25d4d653075fe290c88951a39dd",
-      "runUrl": "https://github.com/llzg/dsh-docker/actions/runs/46285565519",
-      "updatedAt": "2026-11-29T16:51:11.412Z"
+      "headSha": "073d4a2fa6c58db9ac87420a8994729adad1d70e",
+      "runUrl": "https://github.com/llzg/dsh-docker/actions/runs/46320710147",
+      "updatedAt": "2026-11-29T23:04:05.357Z"
     },
     "rc": {
       "channel": "rc",
@@ -18,5 +18,5 @@
       "updatedAt": "2026-11-18T18:20:58.183Z"
     }
   },
-  "updatedAt": "2026-11-29T16:52:35.130Z"
+  "updatedAt": "2026-11-29T23:04:32.950Z"
 }
