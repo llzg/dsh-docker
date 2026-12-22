@@ -5,18 +5,18 @@
       "channel": "alpha",
       "version": "0.3.0-alpha.1",
       "conclusion": "failure",
-      "headSha": "4355916f04fbaba8195307069bf9a2a29d946b70",
-      "runUrl": "https://github.com/llzg/dsh-docker/actions/runs/51086646428",
-      "updatedAt": "2026-12-22T14:52:14.914Z"
+      "headSha": "2381c775e69335f3ebd02a93236684cbe67a48ef",
+      "runUrl": "https://github.com/llzg/dsh-docker/actions/runs/51164447726",
+      "updatedAt": "2026-12-22T20:50:02.665Z"
     },
     "rc": {
       "channel": "rc",
       "version": "0.3.0-rc.4",
       "conclusion": "failure",
-      "headSha": "4355916f04fbaba8195307069bf9a2a29d946b70",
-      "runUrl": "https://github.com/llzg/dsh-docker/actions/runs/51086646428",
-      "updatedAt": "2026-12-22T15:03:39.612Z"
+      "headSha": "2381c775e69335f3ebd02a93236684cbe67a48ef",
+      "runUrl": "https://github.com/llzg/dsh-docker/actions/runs/51164447726",
+      "updatedAt": "2026-12-22T20:47:44.192Z"
     }
   },
-  "updatedAt": "2026-12-22T15:05:45.673Z"
+  "updatedAt": "2026-12-22T20:50:35.255Z"
 }
